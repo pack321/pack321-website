@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>Event RSVP | Cub Scout Pack 321</title>
+<link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/rsvp/rsvp.css">
+<script src="/rsvp/form.js" defer></script>
+</head>
+<body>
+<header><a class="brand" href="/"><img src="/assets/logos/cub-scout-logo.svg" alt=""><span><strong>Pack 321</strong><small>Oak Creek, Wisconsin</small></span></a><a href="/calendar/">Pack calendar</a></header>
+<main>
+<div class="intro"><span class="eyebrow">Family event registration</span><h1 id="event-title">Event RSVP</h1><p id="event-details" aria-live="polite">Loading event details…</p></div>
+<section class="panel" aria-labelledby="form-title">
+<h2 id="form-title">Your family RSVP</h2>
+<p id="status" role="status">Checking registration availability…</p>
+<form id="rsvp-form" hidden>
+<label for="family">Family name</label><input id="family" name="family" autocomplete="organization" required maxlength="100" placeholder="e.g. Griffin">
+<label for="email">Adult contact email</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com">
+<fieldset><legend>Will your family be attending?</legend><div class="choices"><label><input type="radio" name="attending" value="yes" required>Yes, we will attend</label><label><input type="radio" name="attending" value="no" required>No, we cannot attend</label></div></fieldset>
+<div id="counts" hidden><div class="count-grid"><label for="adults">Adults (18+)<input id="adults" name="adults" type="number" inputmode="numeric" min="0" max="30" step="1" value="1"></label><label for="youth">Youth (under 18)<input id="youth" name="youth" type="number" inputmode="numeric" min="0" max="30" step="1" value="0"></label></div><div class="total">Total attending <strong id="total">1</strong></div></div>
+<p class="privacy">Your response is shared only with authorized Pack leadership for event planning. Please submit one RSVP per family; do not include children's names.</p><p id="error" role="alert" hidden></p>
+<button type="submit">Submit RSVP</button>
+</form>
+<noscript>JavaScript is required to submit an RSVP. Email <a href="mailto:rsvp@pack321wi.org">rsvp@pack321wi.org</a> for assistance.</noscript>
+</section>
+<p class="help">Questions or need to change a submitted RSVP? <a href="mailto:rsvp@pack321wi.org">rsvp@pack321wi.org</a></p>
+</main><footer>Cub Scout Pack 321 · Serving families since 1967</footer>
+</body></html>
