@@ -2,7 +2,7 @@
 
 This public form is intentionally disabled on the live Pack website. Test with synthetic family names/email addresses only.
 
-1. In ScoutHQ, create the staging build and apply the separately reviewed PostgreSQL 0036 migration to the **staging database only**. Do not run it against production.
+1. Use the [integrated ScoutHQ draft PR #4](https://github.com/pack321/grijas-platform/pull/4) on the verified current baseline. The unchanged family RSVP migration is now named `0048_family_rsvp.sql`; it has already been applied and validated in the **staging database only**. Do not reapply it merely because of the rename, and do not run it against production. Complete the existing combined protected-fixtures build and acceptance/preservation gate before any Worker activation.
 2. Create a Pages branch-preview deployment. In its preview configuration set `SCOUTHQ_RSVP_ENABLED=true`, `SCOUTHQ_RSVP_PUBLIC_ORIGIN` to the exact HTTPS branch preview hostname, bind `RSVP_HQ` to `scouthq-pack321-staging` (not the live worker), and configure `SCOUTHQ_RSVP_BRIDGE_TOKEN` as a secret of at least 32 random characters.
 3. Use the exact same origin and secret in the staging HQ Worker, and set `SCOUTHQ_RSVP_ENABLED=true` there. Do not enable these settings in production. The token is never sent to the family browser.
 4. Sign in with an authorized staging leadership account and create/publish a confirmed non-recurring Pack event. Open the event details, then Manage Family RSVP. Save enabled settings; copy the registration link and scan its QR code. Submit synthetic Yes and No RSVPs, confirm totals, duplicate-email protection and capacity. Check that a parent, scoped leader, anonymous visitor and unrelated organization cannot view the protected results.
